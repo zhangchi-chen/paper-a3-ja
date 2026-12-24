@@ -1,0 +1,4 @@
+interface:
+  display_name: "英語論文の A3 対訳版"
+  short_description: "英語論文を左に原文、右に日本語訳と解説を並べた A3 横の PDF にする"
+  default_prompt: "$paper-a3-ja を使って、添付の英語論文を左に原文、右に日本語訳と解説を配置した A3 横の PDF にしてください。"
